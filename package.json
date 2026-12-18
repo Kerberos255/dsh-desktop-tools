@@ -1,6 +1,6 @@
 {
   "name": "dsh-desktop-tools",
-  "version": "0.1.11",
+  "version": "0.1.12",
   "type": "module",
   "license": "MIT",
   "description": "通过窗口结构、原生审批和可见的键鼠兜底操作 Windows 应用，默认只读。",
@@ -21,7 +21,7 @@
     "cordis.patch.yml",
     "config.example.json",
     "README.md",
-    "README.en.md",
+    "README.zh-CN.md",
     "SECURITY.md",
     "SKILL.md",
     "config.js",
@@ -29,14 +29,14 @@
   ],
   "peerDependencies": {
     "@deepseek-ai/cordis": "4.0.5-alpha.1 || >=4.0.4 <5.0.0",
-    "@deepseek-ai/dsh-tools": "0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.1-alpha.1 || >=0.2.1",
-    "@deepseek-ai/dsh-llm": "0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.1-alpha.1 || >=0.2.1",
-    "@deepseek-ai/dsh-user-approval": "0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.1-alpha.1 || >=0.2.1",
-    "@deepseek-ai/dsh-tool-call-timeout-policy": "0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.1-alpha.1 || >=0.2.1",
-    "@deepseek-ai/dsh-typert-protocol": "0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.1-alpha.1 || >=0.2.1",
-    "@deepseek-ai/dsh-client-connection": "0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.1-alpha.1 || >=0.2.1",
-    "@deepseek-ai/dsh-client-ui-plugin-manager": "0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.1-alpha.1 || >=0.2.1",
-    "@deepseek-ai/dsh-client-ui-primitives": "0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.1-alpha.1 || >=0.2.1"
+    "@deepseek-ai/dsh-tools": ">=0.3.0-rc.4",
+    "@deepseek-ai/dsh-llm": ">=0.3.0-rc.4",
+    "@deepseek-ai/dsh-user-approval": ">=0.3.0-rc.4",
+    "@deepseek-ai/dsh-tool-call-timeout-policy": ">=0.3.0-rc.4",
+    "@deepseek-ai/dsh-typert-protocol": ">=0.3.0-rc.4",
+    "@deepseek-ai/dsh-client-connection": ">=0.3.0-rc.4",
+    "@deepseek-ai/dsh-client-ui-plugin-manager": ">=0.3.0-rc.4",
+    "@deepseek-ai/dsh-client-ui-primitives": ">=0.3.0-rc.4"
   },
   "dsh": {
     "bundle": {
@@ -59,13 +59,13 @@
   ],
   "engines": {
     "node": ">=24",
-    "dsh": ">=0.2.0-rc.2"
+    "dsh": ">=0.3.0-rc.4"
   },
   "scripts": {
     "test": "node --test tests/desktop-security.test.mjs"
   },
   "dshCompatibility": {
-    "testedRuntime": "0.2.1-rc.2",
+    "testedRuntime": "0.3.0-rc.4",
     "policy": "warn"
   }
 }
